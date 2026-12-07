@@ -14,7 +14,7 @@ VecturaDB 1.0.0-preview.8, built from Chroma, created by a template in your own 
 
 ## What VecturaDB adds to Chroma
 
-VecturaDB keeps the Chroma API, so the Chroma clients connect with the URL of the deployment. Some features of Chroma exist only in Chroma Cloud and in its distributed version: VecturaDB brings them to the single node.
+VecturaDB keeps the Chroma API, so the Chroma clients connect with the URL of the deployment. Some features of Chroma exist only in distributed Chroma, the one Chroma Cloud runs on: VecturaDB brings them to the single node.
 
   * ### API keys
 

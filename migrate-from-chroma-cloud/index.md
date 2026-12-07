@@ -6,7 +6,7 @@ Source: https://vecturadb.org/migrate-from-chroma-cloud/
 
 Not sure about your case? [Open an issue in the VecturaDB repository](https://github.com/VecturaDB/VecturaDB/issues/new), describe your data and your setup, and we will take a look on a best-effort basis.
 
-Chroma Cloud stops accepting writes on 7 December 2026 and stops serving reads on 22 December 2026 ([Chroma's notice](https://www.trychroma.com/cloud-wind-down)). Open-source Chroma 1.5.9 runs on your own server, but on a single node it refuses the Search API, sparse vector indexes and BM25: `Search operation is not implemented for local executor`. If your app uses hybrid search on Chroma Cloud, it does not run there as it is.
+Chroma Cloud takes no writes from 7 December 2026 and serves no reads from 22 December 2026 ([Chroma's notice](https://www.trychroma.com/cloud-wind-down)). Open-source Chroma 1.5.9 runs on your own server, but on a single node it refuses the Search API, sparse vector indexes and BM25: `Search operation is not implemented for local executor`. If your app uses hybrid search on Chroma Cloud, it does not run there as it is.
 
 VecturaDB is a single-node server built from Chroma, with the same API, that has those features: the Search API with dense and sparse ranks and RRF, sparse vectors, BM25, SPANN, collection fork, conditional transactions and attached functions. The full list, each feature with how it is tested: [What VecturaDB has](https://vecturadb.org/features/). It is an independent project, not affiliated with Chroma.
 
@@ -49,7 +49,7 @@ The copy waits when the server asks it to, when a server fails and when the netw
 
 A collection with no differences is left alone. For the others the CLI asks what to do. Where nobody can answer, add `--resume --yes` to add the records it does not have, or `--force --yes` to make it an exact copy of Chroma Cloud: `--force` also removes the records that are not on Chroma Cloud.
 
-Run it once more just before 7 December 2026, to take the last writes, and check the result with verify.py.
+Run it once more before 22 December 2026, to take the last writes, and check the result with verify.py. According to Chroma's notice, Chroma Cloud takes no writes from 7 December 2026, so a copy made after that day holds them all.
 
 ## 3\. Check the copy
 
