@@ -229,4 +229,4 @@ We did not test:
 
 ## Your data on Chroma Cloud
 
-Chroma Cloud stops accepting writes on 7 December 2026, and stops serving reads on 22 December 2026. To move your collections, follow [Migrate from Chroma Cloud to a self-hosted Chroma server](https://vecturadb.org/migrate-from-chroma-cloud/).
+According to Chroma's notice, Chroma Cloud takes no writes from 7 December 2026 and serves no reads from 22 December 2026. To move your collections, follow [Migrate from Chroma Cloud to a self-hosted Chroma server](https://vecturadb.org/migrate-from-chroma-cloud/).

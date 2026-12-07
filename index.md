@@ -189,7 +189,7 @@ Leaving Chroma Cloud
 
 ## Guides for every destination, Chroma included
 
-Chroma Cloud is winding down: it stops accepting writes on 7 December 2026 and stops serving reads on 22 December 2026.
+Chroma Cloud is winding down: according to Chroma's notice, it takes no writes from 7 December 2026 and serves no reads from 22 December 2026.
 
 The `vecturadb copy` command copies collections from Chroma Cloud into a running VecturaDB, sparse and BM25 indexes included: see [Migrate from Chroma Cloud](https://vecturadb.org/migrate-from-chroma-cloud/).
 

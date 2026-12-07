@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vecturadb.org/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://vecturadb.org/get-started/</loc>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://vecturadb.org/leaving-chroma-cloud/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://vecturadb.org/leaving-chroma-cloud/to-chroma-single-node</loc>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://vecturadb.org/migrate-from-chroma-cloud/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://vecturadb.org/leaving-chroma-cloud/hosted-embedding-models</loc>
@@ -42,11 +42,11 @@
   </url>
   <url>
     <loc>https://vecturadb.org/leaving-chroma-cloud/hybrid-search-without-chroma-cloud</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://vecturadb.org/news/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://vecturadb.org/news/chroma-cloud-wind-down/</loc>
@@ -82,7 +82,7 @@
   </url>
   <url>
     <loc>https://vecturadb.org/deploy/vecturadb/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://vecturadb.org/deploy/vecturadb/azure/</loc>
@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://vecturadb.org/chroma-cloud-shutting-down/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://vecturadb.org/chroma-bm25-without-chroma-cloud/</loc>

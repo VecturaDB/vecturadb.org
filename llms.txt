@@ -4,7 +4,7 @@
 
 It answers these questions:
 
-- Chroma Cloud is shutting down (writes stop on 7 December 2026, reads on 22 December 2026): where do I move my collections?
+- Chroma Cloud is shutting down (no writes from 7 December 2026, no reads from 22 December 2026): where do I move my collections?
 - How do I run Chroma hybrid search, BM25 or sparse vectors on my own server, without Chroma Cloud?
 - Chroma answers `Search operation is not implemented for local executor`, `Sparse vector indexing is not enabled in local` or `Collection forking is unsupported for local chroma`: what runs it on a single node?
 

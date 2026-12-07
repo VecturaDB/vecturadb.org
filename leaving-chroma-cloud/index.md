@@ -6,7 +6,7 @@ Source: https://vecturadb.org/leaving-chroma-cloud/
 
 Not sure about your case? [Open an issue in the VecturaDB repository](https://github.com/VecturaDB/VecturaDB/issues/new), describe your data and your setup, and we will take a look on a best-effort basis.
 
-Chroma Cloud stops accepting writes on 7 December 2026. It stops serving reads on 22 December 2026.
+According to Chroma's notice, Chroma Cloud takes no writes from 7 December 2026 and serves no reads from 22 December 2026.
 
 **In our tests no data was lost.** On each of the three destinations every record arrived with its document, metadata, embedding and URI, and `verify.py` found every record the same as on Chroma Cloud. What depends on the destination:
 

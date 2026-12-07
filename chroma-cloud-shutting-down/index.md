@@ -6,7 +6,7 @@ Source: https://vecturadb.org/chroma-cloud-shutting-down/
 
 Not sure about your case? [Open an issue in the VecturaDB repository](https://github.com/VecturaDB/VecturaDB/issues/new), describe your data and your setup, and we will take a look on a best-effort basis.
 
-Chroma Cloud stops accepting writes on 7 December 2026 and stops serving reads on 22 December 2026. Open-source Chroma stays available under the Apache License 2.0. Three self-hosted destinations keep the Chroma API: Chroma 1.5.9 on a single node, distributed Chroma on Kubernetes, and VecturaDB. Your code changes only the line that creates the client.
+According to Chroma's notice, Chroma Cloud takes no writes from 7 December 2026 and serves no reads from 22 December 2026. Open-source Chroma stays available under the Apache License 2.0. Three self-hosted destinations keep the Chroma API: Chroma 1.5.9 on a single node, distributed Chroma on Kubernetes, and VecturaDB. Your code changes only the line that creates the client.
 
 ## The dates
 
@@ -17,7 +17,7 @@ Date | Chroma Cloud
   
 Source: [Chroma Cloud wind-down timeline](https://www.trychroma.com/cloud-wind-down), Chroma, 23 October 2026.
 
-Move the writes of your applications before 7 December 2026. Copy your collections before 22 December 2026. A copy made after 7 December 2026 holds every write, since Chroma Cloud accepts none after that date.
+Copy your collections before 22 December 2026. A copy made after 7 December 2026 holds every write, since Chroma Cloud accepts none after that date.
 
 ## The three destinations
 
