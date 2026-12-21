@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Search operation is not implemented for local executor: the Chroma error and the fix · VecturaDB</title>
-<meta name="description" content="Chroma 1.5.9 answers Search operation is not implemented for local executor when you call the Search API on a single-node server. Chroma runs the Search API only in its distributed form, the one Chroma Cloud is built on. VecturaDB, a single-node server built from Chroma with the same API, runs the same code.">
+<meta name="description" content="Chroma 1.5.9 answers Search operation is not implemented for local executor when you call the Search API on a single-node server. Chroma runs the Search API only in its distributed form, the engine behind Chroma Cloud. VecturaDB, a single-node server built from Chroma with the same API, runs the same code.">
 <link rel="canonical" href="https://vecturadb.org/search-operation-is-not-implemented-for-local-executor/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://vecturadb.org/search-operation-is-not-implemented-for-local-executor/">
 <meta property="og:title" content="Search operation is not implemented for local executor: the Chroma error and the fix">
-<meta property="og:description" content="Chroma 1.5.9 answers Search operation is not implemented for local executor when you call the Search API on a single-node server. Chroma runs the Search API only in its distributed form, the one Chroma Cloud is built on. VecturaDB, a single-node server built from Chroma with the same API, runs the same code.">
+<meta property="og:description" content="Chroma 1.5.9 answers Search operation is not implemented for local executor when you call the Search API on a single-node server. Chroma runs the Search API only in its distributed form, the engine behind Chroma Cloud. VecturaDB, a single-node server built from Chroma with the same API, runs the same code.">
 <!-- site-head -->
 <meta property="og:site_name" content="VecturaDB">
 <meta property="og:image" content="https://vecturadb.org/vecturadb-social-cloud-distributed-1280x640.png">
@@ -66,7 +66,7 @@
 <p><strong>Disclaimer.</strong> This page is provided as is, without warranty of any kind, as stated in the Apache License 2.0. Your data, versions and setup may behave differently. Back up your data and test on a copy first. You are responsible for your data.</p>
 <p>Not sure about your case? <a href="https://github.com/VecturaDB/VecturaDB/issues/new">Open an issue in the VecturaDB repository</a>, describe your data and your setup, and we will take a look on a best-effort basis.</p>
 </div>
-<p>Chroma 1.5.9 answers <code>Search operation is not implemented for local executor</code> when you call the Search API on a single-node server. Chroma runs the Search API only in its distributed form, the one Chroma Cloud is built on. VecturaDB, a single-node server built from Chroma with the same API, runs the same code.</p>
+<p>Chroma 1.5.9 answers <code>Search operation is not implemented for local executor</code> when you call the Search API on a single-node server. Chroma runs the Search API only in its distributed form, the engine behind Chroma Cloud. VecturaDB, a single-node server built from Chroma with the same API, runs the same code.</p>
 <p>VecturaDB is an independent project, not affiliated with Chroma.</p>
 <h2 id="the-error">The error</h2>
 <p>The Search API is <code>collection.search()</code>, with <code>Knn</code>, <code>Rrf</code>, <code>select</code> and <code>group_by</code>. This call raises it:</p>

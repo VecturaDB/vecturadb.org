@@ -6,7 +6,7 @@ Source: https://vecturadb.org/search-operation-is-not-implemented-for-local-exec
 
 Not sure about your case? [Open an issue in the VecturaDB repository](https://github.com/VecturaDB/VecturaDB/issues/new), describe your data and your setup, and we will take a look on a best-effort basis.
 
-Chroma 1.5.9 answers `Search operation is not implemented for local executor` when you call the Search API on a single-node server. Chroma runs the Search API only in its distributed form, the one Chroma Cloud is built on. VecturaDB, a single-node server built from Chroma with the same API, runs the same code.
+Chroma 1.5.9 answers `Search operation is not implemented for local executor` when you call the Search API on a single-node server. Chroma runs the Search API only in its distributed form, the engine behind Chroma Cloud. VecturaDB, a single-node server built from Chroma with the same API, runs the same code.
 
 VecturaDB is an independent project, not affiliated with Chroma.
 

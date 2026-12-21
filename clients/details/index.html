@@ -706,7 +706,7 @@
 <h2 id="spann">SPANN</h2>
 <p>On VecturaDB 1.0.0-preview.10.post1, a collection that asks for SPANN gets a SPANN index on the single node. We tested it with four clients: <code>chromadb-client</code> 1.5.9 for Python, <code>chromadb</code> 3.5.0 for JavaScript, <code>chroma</code> 0.15.0 for Rust and <code>ChromaDotNet.Client</code> 2.20.0. Each client created a collection with SPANN in its configuration, added 3 records and queried [1, 0], 2 results. On VecturaDB the collection reported a SPANN index, and the query gave r1 then r3 with all four clients. Chroma 1.5.9 created an HNSW index instead, as a single Chroma server ignores the SPANN settings: the clients for Python, JavaScript and Rust went on with it, and <code>ChromaDotNet.Client</code> refused the collection and deleted it.</p>
 <h2 id="features-of-distributed-chroma">Features of distributed Chroma</h2>
-<p>Nine of the clients have calls for features of distributed Chroma, the one Chroma Cloud runs on, that Chroma 1.5.9 does not have on a single node. Each of them ran the same steps 24 to 35 against VecturaDB 1.0.0-preview.10.post1 and against Chroma 1.5.9:</p>
+<p>Nine of the clients have calls for features of distributed Chroma, the engine behind Chroma Cloud, that Chroma 1.5.9 does not have on a single node. Each of them ran the same steps 24 to 35 against VecturaDB 1.0.0-preview.10.post1 and against Chroma 1.5.9:</p>
 <ul>
 <li><strong>Fork</strong>: a collection of 3 records, its fork and the count of the fork, the fork count, then both collections deleted.</li>
 <li><strong>Read levels</strong>: a collection of 3 records, with SPANN in its configuration where the client can ask for it, then a search at <code>index_and_wal</code> and one at <code>index_only</code>.</li>

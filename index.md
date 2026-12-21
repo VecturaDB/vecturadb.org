@@ -45,7 +45,7 @@ Features
 
 ## The features of Chroma Cloud, that is, of distributed Chroma, on a single node
 
-Some features of Chroma exist only in distributed Chroma, the one Chroma Cloud runs on: sparse vectors, the BM25 index and hybrid search. VecturaDB brings them to the single-node database, the one that runs with Docker, as a server, or inside a Python application. Each feature, with how it is tested: [What VecturaDB has beyond Chroma 1.5.9](https://vecturadb.org/features/).
+Some features of Chroma exist only in distributed Chroma, the engine behind Chroma Cloud: sparse vectors, the BM25 index and hybrid search. VecturaDB brings them to the single-node database, the one that runs with Docker, as a server, or inside a Python application. Each feature, with how it is tested: [What VecturaDB has beyond Chroma 1.5.9](https://vecturadb.org/features/).
 
 ### Sparse vectors
 
@@ -181,7 +181,7 @@ Clients
 
 ## Chroma clients, tested on VecturaDB
 
-We ran 15 Chroma clients, in 11 languages, with the same test against VecturaDB 1.0.0-preview.10.post1 and against Chroma 1.5.9. In our tests each client gave the same result on the two servers in the steps that Chroma 1.5.9 has, failures included. In the features of distributed Chroma, the one Chroma Cloud runs on, 71 steps passed on VecturaDB and 34 failed on Chroma 1.5.9.
+We ran 15 Chroma clients, in 11 languages, with the same test against VecturaDB 1.0.0-preview.10.post1 and against Chroma 1.5.9. In our tests each client gave the same result on the two servers in the steps that Chroma 1.5.9 has, failures included. In the features of distributed Chroma, the engine behind Chroma Cloud, 71 steps passed on VecturaDB and 34 failed on Chroma 1.5.9.
 
 [See the clients](https://vecturadb.org/clients/)
 

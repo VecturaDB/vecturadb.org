@@ -568,7 +568,7 @@ On VecturaDB 1.0.0-preview.10.post1, a collection that asks for SPANN gets a SPA
 
 ## Features of distributed Chroma
 
-Nine of the clients have calls for features of distributed Chroma, the one Chroma Cloud runs on, that Chroma 1.5.9 does not have on a single node. Each of them ran the same steps 24 to 35 against VecturaDB 1.0.0-preview.10.post1 and against Chroma 1.5.9:
+Nine of the clients have calls for features of distributed Chroma, the engine behind Chroma Cloud, that Chroma 1.5.9 does not have on a single node. Each of them ran the same steps 24 to 35 against VecturaDB 1.0.0-preview.10.post1 and against Chroma 1.5.9:
 
   * **Fork** : a collection of 3 records, its fork and the count of the fork, the fork count, then both collections deleted.
   * **Read levels** : a collection of 3 records, with SPANN in its configuration where the client can ask for it, then a search at `index_and_wal` and one at `index_only`.

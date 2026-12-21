@@ -8,7 +8,7 @@ Source: https://vecturadb.org/leaving-chroma-cloud/to-chroma-distributed
 
 Not sure about your case? [Open an issue in the VecturaDB repository](https://github.com/VecturaDB/VecturaDB/issues/new), describe your data and your setup, and we will take a look on a best-effort basis.
 
-Distributed Chroma is the open-source, multi-service form of Chroma, the one Chroma Cloud is built on. It runs on Kubernetes. Of the three destinations, it is the closest to Chroma Cloud: in our tests every feature worked, collection fork included, with the same answers.
+Distributed Chroma, the engine behind Chroma Cloud, is the open-source, multi-service form of Chroma. It runs on Kubernetes. Of the three destinations, it is the closest to Chroma Cloud: in our tests every feature worked, collection fork included, with the same answers.
 
 In Chroma's words:
 
