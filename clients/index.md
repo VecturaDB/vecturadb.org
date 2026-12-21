@@ -34,7 +34,7 @@ In the [details](https://vecturadb.org/clients/details/): the steps of each clie
 
 ## Features of distributed Chroma
 
-Nine of the clients have calls for features of distributed Chroma, the one Chroma Cloud runs on: fork, read levels, attached functions and CRN. They are `chromadb-client` 1.5.9 for Python, `chromadb` 3.5.0 for JavaScript, `ChromaDotNet.Client` 2.20.0 for .NET, `github.com/amikos-tech/chroma-go` v0.4.1 for Go, `codewithkyrian/chromadb-php` 1.0.0 for PHP, `helgesverre/chromadb` v3.0.0 for PHP, `chromadb` 2.0.0 for Dart, `chroma` 0.15.0 for Rust and `chroma-db` 0.9.0 for Ruby. On VecturaDB, 71 of their steps passed, none failed, 36 are not in the client and 1 answered 200 without reading the name back. On Chroma 1.5.9, 21 passed, 34 failed, 36 are not in the client, 16 did not run after an error and 1 answered 200 without reading the name back.
+Nine of the clients have calls for features of distributed Chroma, the engine behind Chroma Cloud: fork, read levels, attached functions and CRN. They are `chromadb-client` 1.5.9 for Python, `chromadb` 3.5.0 for JavaScript, `ChromaDotNet.Client` 2.20.0 for .NET, `github.com/amikos-tech/chroma-go` v0.4.1 for Go, `codewithkyrian/chromadb-php` 1.0.0 for PHP, `helgesverre/chromadb` v3.0.0 for PHP, `chromadb` 2.0.0 for Dart, `chroma` 0.15.0 for Rust and `chroma-db` 0.9.0 for Ruby. On VecturaDB, 71 of their steps passed, none failed, 36 are not in the client and 1 answered 200 without reading the name back. On Chroma 1.5.9, 21 passed, 34 failed, 36 are not in the client, 16 did not run after an error and 1 answered 200 without reading the name back.
 
 The steps of each client: [Features of distributed Chroma](https://vecturadb.org/clients/details/#features-of-distributed-chroma), in the details.
 
